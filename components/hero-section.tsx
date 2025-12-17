@@ -30,8 +30,8 @@ export function HeroSection() {
                 className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl text-pretty animate-fade-in-up"
                 style={{ animationDelay: "200ms" }}
               >
-                Take control of your YouTube experience. Hide distractions, set
-                smart limits, and stay focused.
+                Take control of your YouTube experience. Set smart limits, block
+                distractions, and stay focused.
               </p>
             </div>
 

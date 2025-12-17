@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "ProductiTube - Your YouTube, Your Rules",
   description:
-    "Take control of your YouTube experience. Hide distractions, set smart limits, and stay focused with ProductiTube Chrome extension.",
+    "Take control of your YouTube experience. Set smart limits, block distractions, and stay focused with ProductiTube Chrome extension.",
   icons: {
     icon: "/icon128.png",
     apple: "/icon128.png",
